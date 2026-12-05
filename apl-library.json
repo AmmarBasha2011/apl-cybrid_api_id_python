@@ -1,0 +1,20 @@
+{
+  "name": "cybrid_api_id_python",
+  "package": "cybrid-api-id-python",
+  "version": "1.0.0",
+  "title": "مكتبة cybrid_api_id_python — مكتبة cybrid_api_id للغة APL للغة APL",
+  "description": "مكتبة cybrid_api_id للغة APL. كلمات عربية للغة APL تلف حزمة cybrid_api_id.",
+  "entry": "cybrid_api_id_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cybrid-api-id-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cybrid_api_id_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cybrid_api_id_python"
+}
